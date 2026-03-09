@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "PogIGSS",
+  "version": "1.0.0",
+  "description": "Capture a screenshot of the current page and save it using the Report ID found on the page.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "Save screenshot as Report ID"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "save-screenshot": {
+      "suggested_key": {
+        "default": "Alt+S",
+        "mac": "Alt+S"
+      },
+      "description": "Save screenshot as Report ID filename"
+    }
+  }
+}
